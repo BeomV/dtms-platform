@@ -1,0 +1,900 @@
+{
+  "name": "물류 센터",
+  "plan": {
+    "visualPreset": "clean",
+    "groundPreset": "asphalt",
+    "buildingCount": 1,
+    "buildings": [
+      {
+        "id": "B1",
+        "name": "물류 센터",
+        "labelText": "물류 센터",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "width": 60,
+        "depth": 35,
+        "floors": 1,
+        "floorHeight": 6,
+        "wallThickness": 0.3,
+        "roofType": "flat",
+        "facadePreset": "set2",
+        "floorMaterial": "concrete",
+        "showExteriorWalls": true,
+        "structures": [],
+        "zones": [
+          {
+            "id": "z1",
+            "name": "입고",
+            "floor": 1,
+            "color": "#4a90d9",
+            "x": -22,
+            "z": -6,
+            "width": 10,
+            "depth": 12
+          },
+          {
+            "id": "z2",
+            "name": "보관",
+            "floor": 1,
+            "color": "#a0a0c0",
+            "x": -4,
+            "z": -6,
+            "width": 16,
+            "depth": 16
+          },
+          {
+            "id": "z3",
+            "name": "출고",
+            "floor": 1,
+            "color": "#e8a838",
+            "x": 18,
+            "z": -6,
+            "width": 10,
+            "depth": 12
+          }
+        ],
+        "safetyRoutes": [],
+        "animationRoutes": [
+          {
+            "id": "ar1",
+            "name": "입고→보관",
+            "floor": 1,
+            "color": "#42a5f5",
+            "type": "vehicle",
+            "points": [
+              {
+                "x": -22,
+                "y": 0.1,
+                "z": 0
+              },
+              {
+                "x": -10,
+                "y": 0.1,
+                "z": 0
+              },
+              {
+                "x": 0,
+                "y": 0.1,
+                "z": 0
+              }
+            ]
+          },
+          {
+            "id": "ar2",
+            "name": "보관→출고",
+            "floor": 1,
+            "color": "#ffd54f",
+            "type": "vehicle",
+            "points": [
+              {
+                "x": 0,
+                "y": 0.1,
+                "z": 0
+              },
+              {
+                "x": 10,
+                "y": 0.1,
+                "z": 0
+              },
+              {
+                "x": 20,
+                "y": 0.1,
+                "z": 0
+              }
+            ]
+          }
+        ],
+        "placements": [
+          {
+            "id": "t-p-1",
+            "assetId": "industrial-industrial_container_01",
+            "assetName": "Industrial Container 01",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/industrial_container_01.glb",
+            "label": "선반 1",
+            "labelOffsetY": 0,
+            "floor": 1,
+            "x": -8,
+            "y": 0,
+            "z": -8,
+            "rotationY": 0,
+            "scale": 0.7,
+            "animation": {
+              "type": "none",
+              "routeId": null,
+              "speed": 1,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "industrial_container_01_1"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-2",
+            "assetId": "industrial-industrial_container_01",
+            "assetName": "Industrial Container 01",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/industrial_container_01.glb",
+            "label": "선반 2",
+            "labelOffsetY": 0,
+            "floor": 1,
+            "x": -4,
+            "y": 0,
+            "z": -8,
+            "rotationY": 0,
+            "scale": 0.7,
+            "animation": {
+              "type": "none",
+              "routeId": null,
+              "speed": 1,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "industrial_container_01_2"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-3",
+            "assetId": "industrial-industrial_container_01",
+            "assetName": "Industrial Container 01",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/industrial_container_01.glb",
+            "label": "선반 3",
+            "labelOffsetY": 0,
+            "floor": 1,
+            "x": 0,
+            "y": 0,
+            "z": -8,
+            "rotationY": 0,
+            "scale": 0.7,
+            "animation": {
+              "type": "none",
+              "routeId": null,
+              "speed": 1,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "industrial_container_01_3"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-4",
+            "assetId": "industrial-industrial_container_01",
+            "assetName": "Industrial Container 01",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/industrial_container_01.glb",
+            "label": "선반 4",
+            "labelOffsetY": 0,
+            "floor": 1,
+            "x": 4,
+            "y": 0,
+            "z": -8,
+            "rotationY": 0,
+            "scale": 0.7,
+            "animation": {
+              "type": "none",
+              "routeId": null,
+              "speed": 1,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "industrial_container_01_4"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-5",
+            "assetId": "industrial-industrial_container_02",
+            "assetName": "Industrial Container 02",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/industrial_container_02.glb",
+            "label": "선반 5",
+            "labelOffsetY": 0,
+            "floor": 1,
+            "x": -8,
+            "y": 0,
+            "z": -4,
+            "rotationY": 0,
+            "scale": 0.5,
+            "animation": {
+              "type": "none",
+              "routeId": null,
+              "speed": 1,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "industrial_container_02_5"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-6",
+            "assetId": "industrial-industrial_container_02",
+            "assetName": "Industrial Container 02",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/industrial_container_02.glb",
+            "label": "선반 6",
+            "labelOffsetY": 0,
+            "floor": 1,
+            "x": -4,
+            "y": 0,
+            "z": -4,
+            "rotationY": 0,
+            "scale": 0.5,
+            "animation": {
+              "type": "none",
+              "routeId": null,
+              "speed": 1,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "industrial_container_02_6"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-7",
+            "assetId": "industrial-industrial_container_02",
+            "assetName": "Industrial Container 02",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/industrial_container_02.glb",
+            "label": "선반 7",
+            "labelOffsetY": 0,
+            "floor": 1,
+            "x": 0,
+            "y": 0,
+            "z": -4,
+            "rotationY": 0,
+            "scale": 0.5,
+            "animation": {
+              "type": "none",
+              "routeId": null,
+              "speed": 1,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "industrial_container_02_7"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-8",
+            "assetId": "industrial-industrial_container_02",
+            "assetName": "Industrial Container 02",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/industrial_container_02.glb",
+            "label": "선반 8",
+            "labelOffsetY": 0,
+            "floor": 1,
+            "x": 4,
+            "y": 0,
+            "z": -4,
+            "rotationY": 0,
+            "scale": 0.5,
+            "animation": {
+              "type": "none",
+              "routeId": null,
+              "speed": 1,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "industrial_container_02_8"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-9",
+            "assetId": "industrial-wood-pallet",
+            "assetName": "Wood Pallet",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/wood_pallet.glb",
+            "label": "입고 팔레트 1",
+            "labelOffsetY": 0.05,
+            "floor": 1,
+            "x": -22,
+            "y": 0,
+            "z": -4,
+            "rotationY": 0,
+            "scale": 0.3,
+            "animation": {
+              "type": "none",
+              "routeId": null,
+              "speed": 1,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "wood_pallet_9"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-10",
+            "assetId": "industrial-wood-pallet",
+            "assetName": "Wood Pallet",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/wood_pallet.glb",
+            "label": "입고 팔레트 2",
+            "labelOffsetY": 0.05,
+            "floor": 1,
+            "x": -22,
+            "y": 0,
+            "z": 0,
+            "rotationY": 0,
+            "scale": 0.3,
+            "animation": {
+              "type": "none",
+              "routeId": null,
+              "speed": 1,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "wood_pallet_10"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-11",
+            "assetId": "industrial-wood-pallet",
+            "assetName": "Wood Pallet",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/wood_pallet.glb",
+            "label": "출고 팔레트 1",
+            "labelOffsetY": 0.05,
+            "floor": 1,
+            "x": 22,
+            "y": 0,
+            "z": -4,
+            "rotationY": 0,
+            "scale": 0.3,
+            "animation": {
+              "type": "none",
+              "routeId": null,
+              "speed": 1,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "wood_pallet_11"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-12",
+            "assetId": "industrial-wood-pallet",
+            "assetName": "Wood Pallet",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/wood_pallet.glb",
+            "label": "출고 팔레트 2",
+            "labelOffsetY": 0.05,
+            "floor": 1,
+            "x": 22,
+            "y": 0,
+            "z": 0,
+            "rotationY": 0,
+            "scale": 0.3,
+            "animation": {
+              "type": "none",
+              "routeId": null,
+              "speed": 1,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "wood_pallet_12"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-13",
+            "assetId": "industrial-forklift-ts",
+            "assetName": "Forklift Ts",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/forklift_ts.glb",
+            "label": "지게차 1",
+            "labelOffsetY": 0.2,
+            "floor": 1,
+            "x": -16,
+            "y": 0,
+            "z": 6,
+            "rotationY": 0,
+            "scale": 1,
+            "animation": {
+              "type": "route-move",
+              "routeId": "ar1",
+              "speed": 0.2,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "forklift_ts_13"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-14",
+            "assetId": "industrial-forklift-ts",
+            "assetName": "Forklift Ts",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/forklift_ts.glb",
+            "label": "지게차 2",
+            "labelOffsetY": 0.2,
+            "floor": 1,
+            "x": 14,
+            "y": 0,
+            "z": 6,
+            "rotationY": 0,
+            "scale": 1,
+            "animation": {
+              "type": "route-move",
+              "routeId": "ar2",
+              "speed": 0.25,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "forklift_ts_14"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-15",
+            "assetId": "industrial-worker",
+            "assetName": "Worker",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/Worker.glb",
+            "label": "입고 담당",
+            "labelOffsetY": 0.6,
+            "floor": 1,
+            "x": -18,
+            "y": 0,
+            "z": 0,
+            "rotationY": 0,
+            "scale": 1,
+            "animation": {
+              "type": "none",
+              "routeId": null,
+              "speed": 1,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "worker_15"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-16",
+            "assetId": "industrial-worker",
+            "assetName": "Worker",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/Worker.glb",
+            "label": "출고 담당",
+            "labelOffsetY": 0.6,
+            "floor": 1,
+            "x": 18,
+            "y": 0,
+            "z": 0,
+            "rotationY": 0,
+            "scale": 1,
+            "animation": {
+              "type": "none",
+              "routeId": null,
+              "speed": 1,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "worker_16"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-17",
+            "assetId": "industrial-conveyor-belt",
+            "assetName": "Conveyor Belt",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/conveyor_belt.glb",
+            "label": "분류 컨베이어",
+            "labelOffsetY": 0,
+            "floor": 1,
+            "x": 0,
+            "y": 0,
+            "z": 8,
+            "rotationY": 0,
+            "scale": 0.2,
+            "animation": {
+              "type": "conveyor-belt",
+              "routeId": null,
+              "speed": 1,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "x"
+            },
+            "dataBinding": {
+              "bindingKey": "conveyor_belt_17"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-18",
+            "assetId": "industrial-scanner",
+            "assetName": "Scanner",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/scanner.glb",
+            "label": "바코드 스캐너",
+            "labelOffsetY": 0,
+            "floor": 1,
+            "x": -14,
+            "y": 0,
+            "z": 0,
+            "rotationY": 0,
+            "scale": 0.5,
+            "animation": {
+              "type": "none",
+              "routeId": null,
+              "speed": 1,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "scanner_18"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-19",
+            "assetId": "industrial-cctv",
+            "assetName": "Cctv",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/cctv.glb",
+            "label": "CCTV",
+            "labelOffsetY": 0.2,
+            "floor": 1,
+            "x": -26,
+            "y": 0,
+            "z": -14,
+            "rotationY": 0,
+            "scale": 0.7,
+            "animation": {
+              "type": "spin",
+              "routeId": null,
+              "speed": 0.1,
+              "loop": true,
+              "playbackMode": "ping-pong",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "cctv_19"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          },
+          {
+            "id": "t-p-20",
+            "assetId": "industrial-exit_box",
+            "assetName": "Exit Box",
+            "group": "industrial",
+            "kind": "model",
+            "proceduralType": null,
+            "path": "/assets/library/industrial/exit_box.glb",
+            "label": "비상구",
+            "labelOffsetY": 0,
+            "floor": 1,
+            "x": 26,
+            "y": 0,
+            "z": -14,
+            "rotationY": 0,
+            "scale": 2.1,
+            "animation": {
+              "type": "none",
+              "routeId": null,
+              "speed": 1,
+              "loop": true,
+              "playbackMode": "loop",
+              "axis": "y"
+            },
+            "dataBinding": {
+              "bindingKey": "exit_box_20"
+            },
+            "process": {
+              "enabled": false,
+              "type": "line-flow",
+              "sequencerMode": "process-driven",
+              "routeId": null,
+              "cycleTimeSec": 8,
+              "productLabel": "Product",
+              "description": "",
+              "displayMode": "rule-based",
+              "stations": []
+            }
+          }
+        ]
+      }
+    ],
+    "scenarios": []
+  },
+  "view": {
+    "selectedBuildingId": "B1",
+    "selectedFloor": 1
+  }
+}

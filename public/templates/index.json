@@ -1,0 +1,47 @@
+[
+  {
+    "file": "automotive.json",
+    "label": "자동차 부품 공장",
+    "icon": "🚗",
+    "description": "조립라인 + 로봇암 + 컨베이어 + 지게차 + 안전 시나리오",
+    "buildings": 1,
+    "assets": 22,
+    "scenarios": 1
+  },
+  {
+    "file": "logistics.json",
+    "label": "물류 센터",
+    "icon": "📦",
+    "description": "입고/보관/출고 + 지게차 + 분류 컨베이어",
+    "buildings": 1,
+    "assets": 15,
+    "scenarios": 0
+  },
+  {
+    "file": "semiconductor.json",
+    "label": "반도체 클린룸",
+    "icon": "💻",
+    "description": "노광기 + 에칭 + 검사 + 웨이퍼 이송",
+    "buildings": 1,
+    "assets": 9,
+    "scenarios": 0
+  },
+  {
+    "file": "food.json",
+    "label": "식품 가공 공장",
+    "icon": "🍽️",
+    "description": "원료 투입 + 가공 라인 + 포장 + 냉장",
+    "buildings": 1,
+    "assets": 12,
+    "scenarios": 0
+  },
+  {
+    "file": "simple.json",
+    "label": "기본 공장 (입문용)",
+    "icon": "🏭",
+    "description": "컨베이어 + 작업자 + 지게차 (처음 시작하기 좋음)",
+    "buildings": 1,
+    "assets": 5,
+    "scenarios": 0
+  }
+]
